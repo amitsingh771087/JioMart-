@@ -1,0 +1,20 @@
+export const Typography = {
+  fontSize: {
+    xs: 11,
+    sm: 12,
+    base: 14,
+    md: 15,
+    lg: 16,
+    xl: 18,
+    xxl: 22,
+    xxxl: 28,
+    hero: 32,
+  },
+
+  fontWeight: {
+    regular: "400",
+    medium: "500",
+    semibold: "600",
+    bold: "700",
+  },
+};
