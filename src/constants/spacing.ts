@@ -6,4 +6,10 @@ export const Spacing = {
   lg: 20,
   xl: 24,
   xxl: 32,
-};
+  xxxl: 40,
+  huge: 48,
+  giant: 64,
+  massive: 80,
+  section: 96,
+  hero: 128,
+} as const;

@@ -26,4 +26,11 @@ export const Colors = {
   errorRed: "#D32F2F",
   successGreen: "#2E7D32",
   warningYesllow: "#FBC02D",
+
+  success: "#2E7D32",
+  danger: "#D32F2F",
+
+  secondary: "#F5F5F5",
+
+  transparent: "transparent",
 };
