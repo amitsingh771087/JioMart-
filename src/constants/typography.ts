@@ -1,21 +1,40 @@
 export const Typography = {
+  fontFamily: {
+    regular: "System",
+    medium: "System",
+    bold: "System",
+  },
+
   fontSize: {
-    xs: 11,
-    sm: 12,
-    base: 14,
-    md: 15,
-    lg: 16,
-    xl: 18,
-    xxl: 22,
-    xxxl: 28,
-    hero: 32,
+    hero: 36,
+
+    h1: 32,
+    h2: 28,
+    h3: 24,
+    h4: 20,
+    h5: 18,
+    h6: 16,
+
+    body: 14,
+    bodySmall: 12,
+
+    label: 12,
+    caption: 11,
+
+    button: 16,
   },
 
   fontWeight: {
-    regular: "400" as const,
-    medium: "500" as const,
-    semibold: "600" as const,
-    bold: "700" as const,
-    extrabold: "800" as const,
+    regular: "400",
+    medium: "500",
+    semibold: "600",
+    bold: "700",
+    extrabold: "800",
   },
-};
+
+  lineHeight: {
+    tight: 1.2,
+    normal: 1.4,
+    relaxed: 1.6,
+  },
+} as const;

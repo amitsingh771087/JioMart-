@@ -6,10 +6,20 @@ import { TextProps } from "./AppText.types";
 
 const variantStyles = {
   hero: styles.hero,
-  title: styles.title,
-  subtitle: styles.subtitle,
+
+  h1: styles.h1,
+  h2: styles.h2,
+  h3: styles.h3,
+  h4: styles.h4,
+  h5: styles.h5,
+  h6: styles.h6,
+
   body: styles.body,
+  bodySmall: styles.bodySmall,
+
+  label: styles.label,
   caption: styles.caption,
+
   button: styles.button,
 };
 
@@ -26,8 +36,8 @@ const AppText = ({
       numberOfLines={numberOfLines}
       style={[
         variantStyles[variant],
-        color && { color },
-        center && { textAlign: "center" },
+        color ? { color } : undefined,
+        center ? { textAlign: "center" } : undefined,
         style,
       ]}
     >
