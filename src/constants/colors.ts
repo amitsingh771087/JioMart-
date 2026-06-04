@@ -22,4 +22,8 @@ export const Colors = {
 
   tabActive: "#E31E24",
   tabInactive: "#888888",
+
+  errorRed: "#D32F2F",
+  successGreen: "#2E7D32",
+  warningYesllow: "#FBC02D",
 };
