@@ -33,4 +33,11 @@ export const Colors = {
   secondary: "#F5F5F5",
 
   transparent: "transparent",
+
+  successBorder: "#2E7D32",
+  warningBorder: "#E65100",
+  errorBorder: "#D32F2F",
+
+  inputBorder: "#DADADA",
+  inputFocusBorder: "#1A6E82",
 };

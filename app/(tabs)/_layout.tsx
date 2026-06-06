@@ -1,6 +1,6 @@
-import { Ionicons } from "@expo/vector-icons";
 import { Tabs } from "expo-router";
 
+import AppIcon from "@/src/components/ui/AppIcon/AppIcon";
 import { Colors } from "@/src/constants";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 
@@ -25,9 +25,9 @@ export default function TabsLayout() {
           title: "Home",
 
           tabBarIcon: ({ focused, color, size }) => (
-            <Ionicons
+            <AppIcon
               name={focused ? "home" : "home-outline"}
-              size={size}
+              size="md"
               color={color}
             />
           ),
@@ -40,9 +40,9 @@ export default function TabsLayout() {
           title: "Categories",
 
           tabBarIcon: ({ focused, color, size }) => (
-            <Ionicons
+            <AppIcon
               name={focused ? "grid" : "grid-outline"}
-              size={size}
+              size="md"
               color={color}
             />
           ),
@@ -55,9 +55,9 @@ export default function TabsLayout() {
           title: "Buy Again",
 
           tabBarIcon: ({ focused, color, size }) => (
-            <Ionicons
+            <AppIcon
               name={focused ? "reload" : "reload-outline"}
-              size={size}
+              size="md"
               color={color}
             />
           ),
@@ -70,9 +70,9 @@ export default function TabsLayout() {
           title: "Offers",
 
           tabBarIcon: ({ focused, color, size }) => (
-            <Ionicons
+            <AppIcon
               name={focused ? "pricetag" : "pricetag-outline"}
-              size={size}
+              size="md"
               color={color}
             />
           ),

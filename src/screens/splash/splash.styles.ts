@@ -35,7 +35,7 @@ export const splashStyles = StyleSheet.create({
   title: {
     position: "absolute",
     color: Colors.white,
-    fontSize: Typography.fontSize.xxxl,
+    fontSize: Typography.fontSize.hero,
     fontWeight: "700",
     left: 95, // appears to the right of logo
   },

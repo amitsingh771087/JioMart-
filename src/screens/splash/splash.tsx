@@ -9,6 +9,10 @@ import Animated, {
   withTiming,
 } from "react-native-reanimated";
 
+import AppText from "@/src/components/ui/AppText/AppText";
+import { Colors } from "@/src/constants";
+import { Navigation } from "@/src/navigation/navigation";
+import { Routes } from "@/src/navigation/routes";
 import { splashStyles } from "@/src/screens/splash/splash.styles";
 
 const Splash = () => {
@@ -51,9 +55,9 @@ const Splash = () => {
       }),
     );
     const timer = setTimeout(() => {
-      router.replace("/onboarding");
+      router.replace("/");
       // Later:
-      // router.replace("/(tabs)/home");
+      Navigation.replace(Routes.Onboarding);
     }, 2500);
 
     return () => clearTimeout(timer);
@@ -100,7 +104,9 @@ const Splash = () => {
           textStyle,
         ]}
       >
-        JioMart
+        <AppText variant="h2" color={Colors.white}>
+          Jio Mart
+        </AppText>
       </Animated.Text>
     </View>
   );
