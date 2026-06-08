@@ -1,5 +1,5 @@
 import { router } from "expo-router";
-import React, { useCallback, useRef, useState } from "react";
+import React, { useCallback, useState } from "react";
 import { View } from "react-native";
 
 import AppText from "@/src/components/ui/AppText/AppText";
@@ -10,12 +10,12 @@ import AppButton from "@/src/components/ui/AppButton/AppButton";
 import AppIcon from "@/src/components/ui/AppIcon/AppIcon";
 import { Navigation } from "@/src/navigation/navigation";
 import { Routes } from "@/src/navigation/routes";
-import BottomSheet from "@gorhom/bottom-sheet";
+
+import { useLocation } from "@/src/hooks/useLocation";
+
 import { onboardingStyles } from "./onboarding.styles";
 
 const Onboarding = () => {
-  const bottomSheetRef = useRef<BottomSheet>(null);
-
   const [showSheet, setShowSheet] = useState(true);
   const handleContinue = () => {
     router.push("/home");
@@ -24,6 +24,8 @@ const Onboarding = () => {
   const handleSheetChanges = useCallback((index: number) => {
     console.log("handleSheetChanges", index);
   }, []);
+
+  const { requestLocation, loading } = useLocation();
 
   return (
     <View style={onboardingStyles.container}>
@@ -76,8 +78,14 @@ const Onboarding = () => {
           <View style={onboardingStyles.buttonContainer}>
             <AppButton
               title="Continue"
-              variant="primary"
-              onPress={() => Navigation.push(Routes.Home)}
+              loading={loading}
+              onPress={async () => {
+                const location = await requestLocation();
+
+                if (location) {
+                  Navigation.replace("/(tabs)/home");
+                }
+              }}
             />
 
             <AppButton

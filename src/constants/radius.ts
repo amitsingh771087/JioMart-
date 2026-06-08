@@ -5,4 +5,5 @@ export const Radius = {
   xl: 20,
   pill: 50,
   circle: 9999,
+  logo: 22,
 };

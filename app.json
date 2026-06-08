@@ -36,6 +36,12 @@
           "resizeMode": "contain",
           "backgroundColor": "#E31E24"
         }
+      ],
+      [
+        "expo-location",
+        {
+          "locationAlwaysAndWhenInUsePermission": "Allow JioMart to access your location for faster delivery and accurate product availability."
+        }
       ]
     ],
     "experiments": {

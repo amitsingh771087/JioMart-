@@ -44,6 +44,9 @@ const AppButton = ({
 
   return (
     <TouchableOpacity
+        accessibilityLabel={title}
+        accessibilityRole="button"
+        accessibilityState={{ disabled: disabled || loading }}
       activeOpacity={0.8}
       disabled={disabled || loading}
       onPress={onPress}

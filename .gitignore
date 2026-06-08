@@ -1,5 +1,11 @@
 # Learn more https://docs.github.com/en/get-started/getting-started-with-git/ignoring-files
 
+
+# Local environment files Optional: Ignore all variations of .env files (production, local, staging, etc.)
+.env
+.env.*
+
+
 # dependencies
 node_modules/
 
