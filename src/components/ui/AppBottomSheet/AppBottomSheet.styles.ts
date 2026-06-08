@@ -22,8 +22,8 @@ export const styles = StyleSheet.create({
   handle: {
     width: 50,
     height: 5,
-    borderRadius: 999,
-    backgroundColor: "#DDD",
+    borderRadius: Radius.circle,
+    backgroundColor: Colors.handleBackground,
     alignSelf: "center",
     marginTop: 10,
     marginBottom: 20,

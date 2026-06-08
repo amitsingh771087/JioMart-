@@ -1,4 +1,4 @@
-import { Colors, Typography } from "@/src/constants";
+import { Colors, Typography, Radius } from "@/src/constants";
 import { StyleSheet } from "react-native";
 
 export const splashStyles = StyleSheet.create({
@@ -13,12 +13,12 @@ export const splashStyles = StyleSheet.create({
     width: 90,
     height: 90,
     backgroundColor: Colors.white,
-    borderRadius: 22,
+    borderRadius: Radius.logo,
     justifyContent: "center",
     alignItems: "center",
 
     // Optional shadow
-    shadowColor: "#000",
+    shadowColor: Colors.black,
     shadowOffset: {
       width: 0,
       height: 4,

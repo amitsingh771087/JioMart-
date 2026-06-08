@@ -1,6 +1,8 @@
+import { Colors } from "@/src/constants";
+
 export const Shadows = {
   card: {
-    shadowColor: "#000",
+    shadowColor: Colors.black,
     shadowOffset: {
       width: 0,
       height: 2,
