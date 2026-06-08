@@ -1,4 +1,8 @@
 export const Colors = {
+  // Core colors
+  black: "#000000",
+  // New UI element colors
+  handleBackground: "#DDD",
   // ==================================================
   // Brand
   // ==================================================
